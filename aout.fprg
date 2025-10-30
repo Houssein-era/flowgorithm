@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="aout"/>
+        <attribute name="authors" value="Houssein-almss"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-09 11:35:40 AM"/>
+        <attribute name="created" value="SG91c3NlaW4tYWxtc3M7REVTS1RPUC1CTDQzUTc2OzIwMjUtMTAtMDk7MDk6MjA6MzkgQU07MzcyNA=="/>
+        <attribute name="edited" value="SG91c3NlaW4tYWxtc3M7REVTS1RPUC1CTDQzUTc2OzIwMjUtMTAtMDk7MTE6MzU6NDAgQU07MTszODIz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Commencer la pr&#233;paration des p&#226;tes au pesto&quot;" newline="True"/>
+            <declare name="TemparatureEau" type="Integer" array="False" size=""/>
+            <assign variable="TemperatureEau" expression="35"/>
+            <output expression="&quot;Remplir la casserole avec de l&#8217;eau.&quot;" newline="True"/>
+            <output expression="&quot;Porter l&#8217;eau &#224; &#233;bullition avec un peu de sel.&quot;" newline="True"/>
+            <if expression="temperatureEau&gt;=100">
+                <then>
+                    <output expression="&quot;L'eau est bouillante.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Faire bouillir l'eau.&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;Mettre les p&#226;tes avec un peu de sel dans l&#8217;eau bouillante.&quot;" newline="True"/>
+            <output expression="&quot;Cuire le temps indiqu&#233; sur le paquet (en g&#233;n&#233;ral 8 &#224; 12 minutes).&quot;" newline="True"/>
+            <for variable="i" start="1" end="8" direction="inc" step="1">
+                <output expression="&quot;Minute &quot; +i+ &quot; de cuisson.&quot;" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
