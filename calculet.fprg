@@ -1,0 +1,87 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="calculet"/>
+        <attribute name="authors" value="Houssein-almss"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-16 11:34:05 AM"/>
+        <attribute name="created" value="SG91c3NlaW4tYWxtc3M7REVTS1RPUC1CTDQzUTc2OzIwMjUtMTAtMTY7MDg6NTc6MTMgQU07MzcyMw=="/>
+        <attribute name="edited" value="SG91c3NlaW4tYWxtc3M7REVTS1RPUC1CTDQzUTc2OzIwMjUtMTAtMTY7MTE6MzQ6MDUgQU07MTszODIx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;Entrez un operateur&quot;" newline="True"/>
+            <declare name="o" type="String" array="False" size=""/>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="o"/>
+            <if expression="o==&quot;+&quot;">
+                <then>
+                    <output expression="&quot;addition : &quot;" newline="True"/>
+                    <output expression="&quot;Entrez le nombre a&quot;" newline="True"/>
+                    <input variable="a"/>
+                    <output expression="&quot;entrez le nombre b&quot;" newline="True"/>
+                    <input variable="b"/>
+                    <output expression="a+b" newline="True"/>
+                </then>
+                <else>
+                    <if expression="o==&quot;-&quot;">
+                        <then>
+                            <output expression="&quot;soustraction&quot;" newline="True"/>
+                            <output expression="&quot;Entrez le nombre a&quot;" newline="True"/>
+                            <input variable="a"/>
+                            <output expression="&quot;Entrez le nombre b&quot;" newline="True"/>
+                            <input variable="b"/>
+                            <output expression="a-b" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="o==&quot;*&quot;">
+                                <then>
+                                    <output expression="&quot;Multiplication&quot;" newline="True"/>
+                                    <output expression="&quot;entrez le nombre a&quot;" newline="True"/>
+                                    <input variable="a"/>
+                                    <output expression="&quot;entrez le nombre b&quot;" newline="True"/>
+                                    <input variable="b"/>
+                                    <output expression="a*b" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="o==&quot;/&quot;">
+                                        <then>
+                                            <output expression="&quot;Division&quot;" newline="True"/>
+                                            <output expression="&quot;Entrez le nombre a&quot;" newline="True"/>
+                                            <input variable="a"/>
+                                            <output expression="&quot;entrez le nombre b&quot;" newline="True"/>
+                                            <input variable="b"/>
+                                            <output expression="a/b" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <if expression="o==&quot;^&quot;">
+                                                <then>
+                                                    <output expression="&quot;Puissance&quot;" newline="True"/>
+                                                    <output expression="&quot;entrez le nombre&quot;" newline="True"/>
+                                                    <input variable="a"/>
+                                                    <output expression="&quot;Entrez la puissance&quot;" newline="True"/>
+                                                    <input variable="b"/>
+                                                    <output expression="a^b" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <if expression="o==&quot;racine&quot;">
+                                                        <then>
+                                                            <output expression="&quot;racine car&#233;&quot;" newline="True"/>
+                                                        </then>
+                                                        <else/>
+                                                    </if>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
